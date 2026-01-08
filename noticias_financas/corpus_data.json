@@ -1,0 +1,2156 @@
+[
+  {
+    "filename": "noticia_1.txt",
+    "metrics": {
+      "num_tokens": 1129,
+      "ttr": 0.37909654561558903,
+      "avg_sentence_len": 29.710526315789473,
+      "polarity_total": -3,
+      "theme": "labour_market"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pos_distribution": {
+        "ADP": 268,
+        "ADJ": 66,
+        "NOUN": 264,
+        "CCONJ": 41,
+        "ADV": 48,
+        "SCONJ": 23,
+        "VERB": 95,
+        "DET": 95,
+        "PROPN": 119,
+        "AUX": 32,
+        "NUM": 4,
+        "PRON": 31
+      },
+      "ner_data": {
+        "MISC": [
+          [
+            "Função Pública",
+            6
+          ],
+          [
+            "Presidente da República",
+            2
+          ],
+          [
+            "Ministério das Finanças",
+            2
+          ],
+          [
+            "BRAP",
+            1
+          ],
+          [
+            "Iniciativa Liberal",
+            1
+          ],
+          [
+            "IGF",
+            1
+          ],
+          [
+            "Presidência da República",
+            1
+          ],
+          [
+            "Chefe do Estado",
+            1
+          ]
+        ],
+        "LOC": [
+          [
+            "Governo",
+            7
+          ],
+          [
+            "Estado",
+            5
+          ],
+          [
+            "Centro de Pessoas e Administração Pública",
+            4
+          ],
+          [
+            "Estado da Administração Pública",
+            2
+          ],
+          [
+            "IRS",
+            1
+          ],
+          [
+            "Administração Central",
+            1
+          ],
+          [
+            "SIOE",
+            1
+          ],
+          [
+            "Administração Pública",
+            1
+          ],
+          [
+            "Finanças",
+            1
+          ],
+          [
+            "Emprego Público",
+            1
+          ]
+        ],
+        "ORG": [
+          [
+            "ECO",
+            4
+          ],
+          [
+            "Administração Pública",
+            3
+          ],
+          [
+            "INA",
+            3
+          ],
+          [
+            "DGAEP",
+            2
+          ],
+          [
+            "Instituto Nacional de Administração",
+            2
+          ],
+          [
+            "Executivo",
+            1
+          ],
+          [
+            "SIADAP",
+            1
+          ],
+          [
+            "eSPap",
+            1
+          ],
+          [
+            "Entidade de Serviços Partilhados da Administração Pública",
+            1
+          ],
+          [
+            "Sistema de Informação da Organização do Estado",
+            1
+          ]
+        ],
+        "PER": [
+          [
+            "Joaquim Miranda Sarmento",
+            2
+          ],
+          [
+            "Marcelo Rebelo de Sousa",
+            2
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "euro",
+          22
+        ],
+        [
+          "pública",
+          18
+        ],
+        [
+          "administração",
+          17
+        ],
+        [
+          "carreira",
+          10
+        ],
+        [
+          "ano",
+          9
+        ],
+        [
+          "estado",
+          9
+        ],
+        [
+          "acordo",
+          8
+        ],
+        [
+          "ter",
+          8
+        ],
+        [
+          "função",
+          7
+        ],
+        [
+          "ir",
+          7
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "carreira",
+          0.020879382808256134
+        ],
+        [
+          "valorização",
+          0.010439691404128067
+        ],
+        [
+          "função",
+          0.009885141704517377
+        ],
+        [
+          "administração",
+          0.009533380037601031
+        ],
+        [
+          "salarial",
+          0.008472978603872037
+        ],
+        [
+          "revisão",
+          0.008472978603872037
+        ],
+        [
+          "pessoas",
+          0.008351753123302455
+        ],
+        [
+          "funcionário",
+          0.00626381484247684
+        ],
+        [
+          "revista",
+          0.00626381484247684
+        ],
+        [
+          "reforma",
+          0.00626381484247684
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_3.txt",
+        "score": 0.074
+      }
+    }
+  },
+  {
+    "filename": "noticia_2.txt",
+    "metrics": {
+      "num_tokens": 1664,
+      "ttr": 0.36177884615384615,
+      "avg_sentence_len": 26.838709677419356,
+      "polarity_total": 20,
+      "theme": "banking_finance"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "pos_distribution": {
+        "DET": 165,
+        "NOUN": 421,
+        "ADP": 415,
+        "VERB": 136,
+        "AUX": 38,
+        "CCONJ": 64,
+        "ADJ": 82,
+        "PROPN": 117,
+        "PRON": 33,
+        "ADV": 41,
+        "SCONJ": 17,
+        "NUM": 11,
+        "SYM": 1
+      },
+      "ner_data": {
+        "LOC": [
+          [
+            "Carris",
+            6
+          ],
+          [
+            "Metro",
+            4
+          ],
+          [
+            "A6",
+            4
+          ],
+          [
+            "A2",
+            4
+          ],
+          [
+            "Lisboa",
+            2
+          ],
+          [
+            "Navegante Metropolitano",
+            2
+          ],
+          [
+            "A13",
+            2
+          ],
+          [
+            "IRS",
+            1
+          ],
+          [
+            "Alfa Pendular",
+            1
+          ],
+          [
+            "Porto",
+            1
+          ]
+        ],
+        "ORG": [
+          [
+            "CP",
+            3
+          ],
+          [
+            "EDP Comercial",
+            2
+          ],
+          [
+            "Galp",
+            2
+          ],
+          [
+            "ERSE",
+            2
+          ],
+          [
+            "Passe Ferroviário Verde",
+            2
+          ],
+          [
+            "IMI",
+            2
+          ],
+          [
+            "AMP",
+            1
+          ],
+          [
+            "Z4",
+            1
+          ],
+          [
+            "NOS",
+            1
+          ],
+          [
+            "Meo",
+            1
+          ]
+        ],
+        "MISC": [
+          [
+            "Andante",
+            2
+          ],
+          [
+            "Navegante e Andante",
+            1
+          ],
+          [
+            "Navegante +65",
+            1
+          ],
+          [
+            "Z2",
+            1
+          ],
+          [
+            "Z3",
+            1
+          ],
+          [
+            "Z5",
+            1
+          ],
+          [
+            "Z6",
+            1
+          ],
+          [
+            "Z8",
+            1
+          ],
+          [
+            "Z9",
+            1
+          ],
+          [
+            "Zapping’",
+            1
+          ]
+        ],
+        "PER": [
+          [
+            "Moche",
+            1
+          ],
+          [
+            "Gonçalo Lobo Xavier",
+            1
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "euro",
+          40
+        ],
+        [
+          "ir",
+          17
+        ],
+        [
+          "preço",
+          17
+        ],
+        [
+          "taxa",
+          13
+        ],
+        [
+          "ano",
+          12
+        ],
+        [
+          "aumentar",
+          11
+        ],
+        [
+          "valor",
+          11
+        ],
+        [
+          "subida",
+          10
+        ],
+        [
+          "serviço",
+          10
+        ],
+        [
+          "novo",
+          9
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "subida",
+          0.015075366648560386
+        ],
+        [
+          "tarifa",
+          0.01055275665399227
+        ],
+        [
+          "mercado",
+          0.009045219989136231
+        ],
+        [
+          "carris",
+          0.009045219989136231
+        ],
+        [
+          "média",
+          0.007537683324280193
+        ],
+        [
+          "passe",
+          0.007537683324280193
+        ],
+        [
+          "metro",
+          0.007537683324280193
+        ],
+        [
+          "juro",
+          0.007537683324280193
+        ],
+        [
+          "aumentar",
+          0.007407669876401503
+        ],
+        [
+          "família",
+          0.006030146659424154
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_4.txt",
+        "score": 0.07
+      }
+    }
+  },
+  {
+    "filename": "noticia_3.txt",
+    "metrics": {
+      "num_tokens": 1154,
+      "ttr": 0.38128249566724437,
+      "avg_sentence_len": 20.607142857142858,
+      "polarity_total": -1,
+      "theme": "banking_finance"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pos_distribution": {
+        "DET": 106,
+        "NOUN": 242,
+        "ADP": 216,
+        "PROPN": 89,
+        "PRON": 39,
+        "VERB": 140,
+        "AUX": 61,
+        "ADJ": 53,
+        "ADV": 56,
+        "CCONJ": 28,
+        "SCONJ": 37,
+        "NUM": 30
+      },
+      "ner_data": {
+        "MISC": [
+          [
+            "Certificados do Tesouro",
+            8
+          ],
+          [
+            "Fatura da Sorte",
+            3
+          ],
+          [
+            "AT",
+            3
+          ],
+          [
+            "Ministério das Finanças",
+            2
+          ],
+          [
+            "Executivo socialista",
+            1
+          ],
+          [
+            "Número de Identificação Fiscal",
+            1
+          ],
+          [
+            "Imposto do Selo",
+            1
+          ]
+        ],
+        "LOC": [
+          [
+            "Estado dos Assuntos Fiscais",
+            3
+          ],
+          [
+            "Finanças",
+            3
+          ],
+          [
+            "Governo",
+            2
+          ],
+          [
+            "Estado",
+            2
+          ],
+          [
+            "Autoridade Tributária",
+            2
+          ],
+          [
+            "Ministério de Miranda Sarmento",
+            1
+          ],
+          [
+            "Governo socialista",
+            1
+          ]
+        ],
+        "PER": [
+          [
+            "Cláudia Reis Duarte",
+            3
+          ],
+          [
+            "António Costa",
+            2
+          ],
+          [
+            "Fernando Medina",
+            2
+          ],
+          [
+            "Nuno Félix",
+            2
+          ],
+          [
+            "Pedro Passos Coelho",
+            2
+          ]
+        ],
+        "ORG": [
+          [
+            "ECO",
+            6
+          ],
+          [
+            "Conselho de Ministros",
+            1
+          ],
+          [
+            "Fisco",
+            1
+          ],
+          [
+            "Agência de Gestão da Tesouraria",
+            1
+          ],
+          [
+            "Dívida Pública",
+            1
+          ],
+          [
+            "IGCP",
+            1
+          ],
+          [
+            "Executivo PSD/CDS",
+            1
+          ],
+          [
+            "PSD",
+            1
+          ],
+          [
+            "CDS-PP",
+            1
+          ],
+          [
+            "Executivo",
+            1
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "euro",
+          23
+        ],
+        [
+          "fatura",
+          15
+        ],
+        [
+          "ano",
+          12
+        ],
+        [
+          "concurso",
+          12
+        ],
+        [
+          "sorteio",
+          11
+        ],
+        [
+          "valor",
+          11
+        ],
+        [
+          "prémio",
+          10
+        ],
+        [
+          "mil",
+          10
+        ],
+        [
+          "milhão",
+          9
+        ],
+        [
+          "tesouro",
+          8
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "sorteio",
+          0.022407142525933413
+        ],
+        [
+          "concurso",
+          0.0165326411782869
+        ],
+        [
+          "certificados",
+          0.014259090698321264
+        ],
+        [
+          "prémio",
+          0.013777200981905753
+        ],
+        [
+          "pedir",
+          0.009644040687334026
+        ],
+        [
+          "contribuinte",
+          0.009644040687334026
+        ],
+        [
+          "retomar",
+          0.00826632058914345
+        ],
+        [
+          "eco",
+          0.00826632058914345
+        ],
+        [
+          "fatura",
+          0.008206639917590559
+        ],
+        [
+          "certificado",
+          0.00814805182761215
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_1.txt",
+        "score": 0.074
+      }
+    }
+  },
+  {
+    "filename": "noticia_4.txt",
+    "metrics": {
+      "num_tokens": 2018,
+      "ttr": 0.3686818632309217,
+      "avg_sentence_len": 32.03174603174603,
+      "polarity_total": 3,
+      "theme": "budget_tax"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "pos_distribution": {
+        "DET": 190,
+        "PROPN": 157,
+        "ADP": 471,
+        "NOUN": 491,
+        "ADV": 72,
+        "AUX": 43,
+        "VERB": 201,
+        "PRON": 54,
+        "CCONJ": 87,
+        "ADJ": 123,
+        "NUM": 18,
+        "SCONJ": 55
+      },
+      "ner_data": {
+        "MISC": [
+          [
+            "IRC",
+            6
+          ],
+          [
+            "Orçamento do Estado",
+            3
+          ],
+          [
+            "Chega",
+            2
+          ],
+          [
+            "Chega de",
+            1
+          ],
+          [
+            "IVA",
+            1
+          ],
+          [
+            "Parcerias Público-Privadas",
+            1
+          ],
+          [
+            "Parceria Público-Privada",
+            1
+          ],
+          [
+            "Estatuto dos Benefícios Fiscais",
+            1
+          ]
+        ],
+        "PER": [
+          [
+            "Luís Montenegro",
+            2
+          ],
+          [
+            "Livre",
+            2
+          ],
+          [
+            "Chega",
+            1
+          ],
+          [
+            "Joaquim Miranda Sarmento",
+            1
+          ],
+          [
+            "José Luís Carneiro",
+            1
+          ],
+          [
+            "Iniciativa Liberal",
+            1
+          ],
+          [
+            "José João Abrantes",
+            1
+          ],
+          [
+            "Rui Afonso",
+            1
+          ],
+          [
+            "Margarida Balseiro Lopes",
+            1
+          ],
+          [
+            "André Ventura",
+            1
+          ]
+        ],
+        "LOC": [
+          [
+            "Governo",
+            10
+          ],
+          [
+            "Chega",
+            9
+          ],
+          [
+            "A6",
+            4
+          ],
+          [
+            "A2",
+            4
+          ],
+          [
+            "A19",
+            3
+          ],
+          [
+            "A8",
+            3
+          ],
+          [
+            "Zona Franca da Madeira",
+            3
+          ],
+          [
+            "Estado",
+            2
+          ],
+          [
+            "A13",
+            2
+          ],
+          [
+            "Leiria Sul",
+            2
+          ]
+        ],
+        "ORG": [
+          [
+            "PS",
+            16
+          ],
+          [
+            "PSD",
+            7
+          ],
+          [
+            "CDS",
+            5
+          ],
+          [
+            "Tribunal Constitucional",
+            4
+          ],
+          [
+            "PCP",
+            4
+          ],
+          [
+            "Parlamento",
+            3
+          ],
+          [
+            "CDS-PP",
+            2
+          ],
+          [
+            "Entidade das Contas",
+            2
+          ],
+          [
+            "Executivo",
+            1
+          ],
+          [
+            "Unidade Técnica de Apoio Orçamental",
+            1
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "proposta",
+          21
+        ],
+        [
+          "ano",
+          17
+        ],
+        [
+          "ps",
+          16
+        ],
+        [
+          "euro",
+          12
+        ],
+        [
+          "aprovar",
+          11
+        ],
+        [
+          "por o",
+          11
+        ],
+        [
+          "governo",
+          10
+        ],
+        [
+          "chega",
+          9
+        ],
+        [
+          "valor",
+          9
+        ],
+        [
+          "pensão",
+          8
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "pensão",
+          0.006258894628899011
+        ],
+        [
+          "despesa",
+          0.005476532800286635
+        ],
+        [
+          "atividade",
+          0.005476532800286635
+        ],
+        [
+          "irc",
+          0.0046941709716742585
+        ],
+        [
+          "tribunal",
+          0.004627010040610778
+        ],
+        [
+          "constitucional",
+          0.004627010040610778
+        ],
+        [
+          "propina",
+          0.003911809143061882
+        ],
+        [
+          "reforço",
+          0.003911809143061882
+        ],
+        [
+          "letivo",
+          0.003911809143061882
+        ],
+        [
+          "voto",
+          0.0036170918887792783
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_7.txt",
+        "score": 0.26
+      }
+    }
+  },
+  {
+    "filename": "noticia_5.txt",
+    "metrics": {
+      "num_tokens": 1013,
+      "ttr": 0.40473840078973344,
+      "avg_sentence_len": 32.67741935483871,
+      "polarity_total": -1,
+      "theme": "budget_tax"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "pos_distribution": {
+        "ADV": 43,
+        "AUX": 27,
+        "DET": 109,
+        "NOUN": 258,
+        "ADP": 227,
+        "ADJ": 69,
+        "VERB": 92,
+        "PROPN": 57,
+        "PRON": 33,
+        "CCONJ": 34,
+        "NUM": 19,
+        "SCONJ": 17
+      },
+      "ner_data": {
+        "LOC": [
+          [
+            "A6",
+            5
+          ],
+          [
+            "A2",
+            4
+          ],
+          [
+            "COFAP",
+            2
+          ],
+          [
+            "A13",
+            2
+          ],
+          [
+            "Almodôvar",
+            2
+          ],
+          [
+            "Alentejo",
+            2
+          ],
+          [
+            "Chega",
+            1
+          ],
+          [
+            "Alentejo A2",
+            1
+          ],
+          [
+            "sul A2",
+            1
+          ],
+          [
+            "Marateca-Caia A6",
+            1
+          ]
+        ],
+        "MISC": [
+          [
+            "Orçamento do Estado",
+            3
+          ],
+          [
+            "NUTS III",
+            1
+          ],
+          [
+            "NUTS III do Alentejo Litoral",
+            1
+          ],
+          [
+            "Concessão Brisa",
+            1
+          ]
+        ],
+        "ORG": [
+          [
+            "PS",
+            6
+          ],
+          [
+            "UTAO",
+            4
+          ],
+          [
+            "Unidade Técnica de Apoio Orçamental",
+            1
+          ],
+          [
+            "Comissão de Orçamento, Finanças e Administração Pública",
+            1
+          ],
+          [
+            "Parlamento",
+            1
+          ],
+          [
+            "OE",
+            1
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "milhão",
+          13
+        ],
+        [
+          "portagem",
+          12
+        ],
+        [
+          "euro",
+          10
+        ],
+        [
+          "ter",
+          8
+        ],
+        [
+          "poder",
+          7
+        ],
+        [
+          "cenário",
+          7
+        ],
+        [
+          "ano",
+          7
+        ],
+        [
+          "outro",
+          7
+        ],
+        [
+          "proposta",
+          6
+        ],
+        [
+          "ps",
+          6
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "via",
+          0.01162117781535592
+        ],
+        [
+          "cenário",
+          0.011003868316716932
+        ],
+        [
+          "impacto",
+          0.007859905940512094
+        ],
+        [
+          "portagem",
+          0.007491033097318283
+        ],
+        [
+          "perito",
+          0.006972706689213551
+        ],
+        [
+          "tráfego",
+          0.006972706689213551
+        ],
+        [
+          "procura",
+          0.006972706689213551
+        ],
+        [
+          "ascender",
+          0.006972706689213551
+        ],
+        [
+          "nível",
+          0.006972706689213551
+        ],
+        [
+          "iii",
+          0.006972706689213551
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_4.txt",
+        "score": 0.135
+      }
+    }
+  },
+  {
+    "filename": "noticia_6.txt",
+    "metrics": {
+      "num_tokens": 2354,
+      "ttr": 0.3343245539507222,
+      "avg_sentence_len": 40.58620689655172,
+      "polarity_total": 0,
+      "theme": "budget_tax"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pos_distribution": {
+        "NOUN": 605,
+        "CCONJ": 98,
+        "VERB": 229,
+        "DET": 238,
+        "ADJ": 178,
+        "ADP": 566,
+        "PROPN": 192,
+        "SCONJ": 54,
+        "PRON": 40,
+        "AUX": 39,
+        "NUM": 12,
+        "ADV": 68
+      },
+      "ner_data": {
+        "MISC": [
+          [
+            "Livre",
+            4
+          ],
+          [
+            "IL",
+            4
+          ],
+          [
+            "Orçamento do Estado",
+            3
+          ],
+          [
+            "Chega",
+            2
+          ],
+          [
+            "Modelo de Apoio à Vida Independente",
+            2
+          ],
+          [
+            "OE2026",
+            1
+          ],
+          [
+            "Parcerias Público-Privadas",
+            1
+          ],
+          [
+            "Parceria Público-Privada",
+            1
+          ],
+          [
+            "Imunoalergologia",
+            1
+          ],
+          [
+            "Tempos Máximos de Resposta Garantidos",
+            1
+          ]
+        ],
+        "ORG": [
+          [
+            "PSD",
+            11
+          ],
+          [
+            "PS",
+            10
+          ],
+          [
+            "SNS",
+            8
+          ],
+          [
+            "PCP",
+            8
+          ],
+          [
+            "CDS-PP",
+            6
+          ],
+          [
+            "Serviço Nacional de Saúde",
+            6
+          ],
+          [
+            "CDS",
+            5
+          ],
+          [
+            "Parlamento",
+            4
+          ],
+          [
+            "Livre",
+            3
+          ],
+          [
+            "BE",
+            2
+          ]
+        ],
+        "LOC": [
+          [
+            "Governo",
+            18
+          ],
+          [
+            "Chega",
+            8
+          ],
+          [
+            "COFAP",
+            3
+          ],
+          [
+            "Linha do Oeste",
+            2
+          ],
+          [
+            "Espanha",
+            2
+          ],
+          [
+            "Governo espanhol",
+            2
+          ],
+          [
+            "Unidades Locais de Saúde",
+            1
+          ],
+          [
+            "ULS",
+            1
+          ],
+          [
+            "Oeste",
+            1
+          ],
+          [
+            "Linha do Norte",
+            1
+          ]
+        ],
+        "PER": [
+          [
+            "Sud-Expresso",
+            1
+          ],
+          [
+            "AVAC",
+            1
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "saúde",
+          24
+        ],
+        [
+          "proposta",
+          21
+        ],
+        [
+          "governo",
+          21
+        ],
+        [
+          "aprovar",
+          20
+        ],
+        [
+          "ano",
+          16
+        ],
+        [
+          "iniciativa",
+          13
+        ],
+        [
+          "nacional",
+          13
+        ],
+        [
+          "psd",
+          11
+        ],
+        [
+          "serviço",
+          11
+        ],
+        [
+          "ps",
+          10
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "saúde",
+          0.010213520083992506
+        ],
+        [
+          "sns",
+          0.0076213716714547105
+        ],
+        [
+          "cuidado",
+          0.0076213716714547105
+        ],
+        [
+          "ensino",
+          0.0057989967631063375
+        ],
+        [
+          "ver",
+          0.005154663789427855
+        ],
+        [
+          "propina",
+          0.004510330815749373
+        ],
+        [
+          "garantir",
+          0.004510330815749373
+        ],
+        [
+          "ferroviário",
+          0.004510330815749373
+        ],
+        [
+          "contra",
+          0.00425563336833021
+        ],
+        [
+          "ciclo",
+          0.0038659978420708912
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_4.txt",
+        "score": 0.259
+      }
+    }
+  },
+  {
+    "filename": "noticia_7.txt",
+    "metrics": {
+      "num_tokens": 1241,
+      "ttr": 0.3690572119258662,
+      "avg_sentence_len": 35.457142857142856,
+      "polarity_total": 2,
+      "theme": "budget_tax"
+    },
+    "deep_analysis": {
+      "sentiment_timeline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "pos_distribution": {
+        "DET": 133,
+        "ADJ": 61,
+        "NOUN": 308,
+        "ADP": 306,
+        "PROPN": 110,
+        "AUX": 31,
+        "ADV": 48,
+        "NUM": 16,
+        "VERB": 119,
+        "PRON": 25,
+        "CCONJ": 34,
+        "SCONJ": 29
+      },
+      "ner_data": {
+        "MISC": [
+          [
+            "IRC",
+            2
+          ],
+          [
+            "IL",
+            2
+          ],
+          [
+            "ISV",
+            2
+          ],
+          [
+            "Orçamento do Estado",
+            1
+          ],
+          [
+            "OE2026",
+            1
+          ],
+          [
+            "ISP",
+            1
+          ],
+          [
+            "Chega de IVA",
+            1
+          ],
+          [
+            "Chega",
+            1
+          ],
+          [
+            "Imposto sobre Veículos",
+            1
+          ],
+          [
+            "Património vínico da",
+            1
+          ]
+        ],
+        "LOC": [
+          [
+            "Governo",
+            4
+          ],
+          [
+            "Chega",
+            4
+          ],
+          [
+            "Base das Lajes",
+            3
+          ],
+          [
+            "COFAP",
+            3
+          ],
+          [
+            "Açores",
+            3
+          ],
+          [
+            "PSP",
+            2
+          ],
+          [
+            "OE2026",
+            1
+          ],
+          [
+            "IL",
+            1
+          ],
+          [
+            "Portugal",
+            1
+          ],
+          [
+            "Regiões Autónomas dos Açores",
+            1
+          ]
+        ],
+        "ORG": [
+          [
+            "PSD",
+            8
+          ],
+          [
+            "PS",
+            7
+          ],
+          [
+            "CDS-PP",
+            4
+          ],
+          [
+            "CDS",
+            4
+          ],
+          [
+            "PCP",
+            3
+          ],
+          [
+            "BE",
+            3
+          ],
+          [
+            "GNR",
+            3
+          ],
+          [
+            "JPP",
+            2
+          ],
+          [
+            "Comissão de Orçamento, Finanças e Administração Pública",
+            1
+          ],
+          [
+            "PSD Madeira",
+            1
+          ]
+        ],
+        "PER": [
+          [
+            "Livre",
+            1
+          ],
+          [
+            "Pedro Nuno Santos",
+            1
+          ]
+        ]
+      },
+      "top_frequency_lemmas": [
+        [
+          "proposta",
+          21
+        ],
+        [
+          "ter",
+          15
+        ],
+        [
+          "psd",
+          9
+        ],
+        [
+          "euro",
+          9
+        ],
+        [
+          "dia",
+          8
+        ],
+        [
+          "viabilizar",
+          8
+        ],
+        [
+          "por o",
+          8
+        ],
+        [
+          "iniciativa",
+          8
+        ],
+        [
+          "ps",
+          7
+        ],
+        [
+          "medida",
+          6
+        ]
+      ],
+      "top_tfidf_keywords": [
+        [
+          "viabilizar",
+          0.006564408069623726
+        ],
+        [
+          "lajes",
+          0.005510687544701033
+        ],
+        [
+          "adaptar",
+          0.005510687544701033
+        ],
+        [
+          "adquirir",
+          0.005510687544701033
+        ],
+        [
+          "desportivo",
+          0.005510687544701033
+        ],
+        [
+          "guarda",
+          0.005510687544701033
+        ],
+        [
+          "ver",
+          0.004969488917227001
+        ],
+        [
+          "açores",
+          0.004969488917227001
+        ],
+        [
+          "voto",
+          0.004923306052217795
+        ],
+        [
+          "psd",
+          0.004440249456878176
+        ]
+      ],
+      "most_similar_article": {
+        "filename": "noticia_4.txt",
+        "score": 0.26
+      }
+    }
+  },
+  {
+    "filename": "CORPUS_META",
+    "total_docs": 7,
+    "similarity_matrix": [
+      [
+        1.0,
+        0.046,
+        0.074,
+        0.058,
+        0.031,
+        0.064,
+        0.053
+      ],
+      [
+        0.046,
+        1.0,
+        0.049,
+        0.07,
+        0.057,
+        0.051,
+        0.069
+      ],
+      [
+        0.074,
+        0.049,
+        1.0,
+        0.073,
+        0.042,
+        0.038,
+        0.048
+      ],
+      [
+        0.058,
+        0.07,
+        0.073,
+        1.0,
+        0.135,
+        0.259,
+        0.26
+      ],
+      [
+        0.031,
+        0.057,
+        0.042,
+        0.135,
+        1.0,
+        0.062,
+        0.064
+      ],
+      [
+        0.064,
+        0.051,
+        0.038,
+        0.259,
+        0.062,
+        1.0,
+        0.219
+      ],
+      [
+        0.053,
+        0.069,
+        0.048,
+        0.26,
+        0.064,
+        0.219,
+        1.0
+      ]
+    ],
+    "filenames_order": [
+      "noticia_1.txt",
+      "noticia_2.txt",
+      "noticia_3.txt",
+      "noticia_4.txt",
+      "noticia_5.txt",
+      "noticia_6.txt",
+      "noticia_7.txt"
+    ]
+  }
+]
